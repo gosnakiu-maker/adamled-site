@@ -1,0 +1,30 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="900" fill="#071018"/>
+  <rect x="70" y="70" width="1060" height="760" rx="36" fill="#0E161F" stroke="#203245"/>
+  <rect x="164" y="182" width="872" height="444" rx="32" fill="#0C141C" stroke="#2E455D"/>
+  <rect x="224" y="242" width="240" height="324" rx="18" fill="url(#paint0_linear)" stroke="#39A1FF"/>
+  <rect x="480" y="242" width="240" height="324" rx="18" fill="url(#paint1_linear)" stroke="#6FD2FF"/>
+  <rect x="736" y="242" width="240" height="324" rx="18" fill="url(#paint2_linear)" stroke="#39A1FF"/>
+  <circle cx="956" cy="182" r="88" fill="url(#paint3_radial)"/>
+  <path d="M165 683H676" stroke="#39A1FF" stroke-width="10" stroke-linecap="round"/>
+  <path d="M165 721H594" stroke="#83CBFF" stroke-width="10" stroke-linecap="round" stroke-opacity="0.82"/>
+  <text x="165" y="783" fill="#EDF4FF" font-family="Arial, sans-serif" font-size="46" font-weight="700">Добавьте assets/foto-2.jpg</text>
+  <defs>
+    <linearGradient id="paint0_linear" x1="344" y1="242" x2="344" y2="566" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#16314B"/>
+      <stop offset="1" stop-color="#0A121A"/>
+    </linearGradient>
+    <linearGradient id="paint1_linear" x1="600" y1="242" x2="600" y2="566" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#17364A"/>
+      <stop offset="1" stop-color="#09121A"/>
+    </linearGradient>
+    <linearGradient id="paint2_linear" x1="856" y1="242" x2="856" y2="566" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#143047"/>
+      <stop offset="1" stop-color="#09121A"/>
+    </linearGradient>
+    <radialGradient id="paint3_radial" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(956 182) rotate(90) scale(88)">
+      <stop stop-color="#71DCFF"/>
+      <stop offset="1" stop-color="#39A1FF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+</svg>

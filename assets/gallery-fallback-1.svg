@@ -1,0 +1,20 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="900" fill="#091019"/>
+  <rect x="67" y="67" width="1066" height="766" rx="36" fill="#0F151D" stroke="#213346"/>
+  <circle cx="248" cy="250" r="124" fill="url(#paint0_radial)"/>
+  <rect x="161" y="408" width="878" height="232" rx="28" fill="#101A24" stroke="#2A3E53"/>
+  <rect x="222" y="469" width="234" height="110" rx="18" fill="#101E2C" stroke="#39A1FF"/>
+  <rect x="483" y="469" width="234" height="110" rx="18" fill="#101E2C" stroke="#71DCFF"/>
+  <rect x="744" y="469" width="234" height="110" rx="18" fill="#101E2C" stroke="#39A1FF"/>
+  <path d="M717 296H1004" stroke="#39A1FF" stroke-width="10" stroke-linecap="round"/>
+  <path d="M717 334H961" stroke="#6EBBFF" stroke-width="10" stroke-linecap="round" stroke-opacity="0.8"/>
+  <path d="M717 372H893" stroke="#A7D6FF" stroke-width="10" stroke-linecap="round" stroke-opacity="0.6"/>
+  <text x="161" y="732" fill="#EDF4FF" font-family="Arial, sans-serif" font-size="46" font-weight="700">Добавьте assets/foto.jpg</text>
+  <text x="161" y="783" fill="#9BB0C6" font-family="Arial, sans-serif" font-size="28">На его месте появится реальная фотография объекта</text>
+  <defs>
+    <radialGradient id="paint0_radial" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(248 250) rotate(90) scale(124)">
+      <stop stop-color="#71DCFF"/>
+      <stop offset="1" stop-color="#39A1FF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+</svg>
